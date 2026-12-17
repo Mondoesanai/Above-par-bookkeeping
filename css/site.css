@@ -999,3 +999,9 @@ a.review-bubble__who:hover{opacity:.75}
 .gridreveal__glow{position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 60% at 20% 30%,rgba(206,155,80,.16),transparent 70%)}
 @media (prefers-reduced-motion:reduce){.gridreveal__cells i{opacity:.4;transform:none}}
 
+
+/* 2026-12-17: crawler-safe counter reveal (see js/site.js countUp) — digits
+   are correct from first paint; only this transform/opacity pop animates. */
+[data-count]{opacity:0;transform:translateY(8px) scale(.94);transition:opacity .5s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1)}
+[data-count].counted{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){[data-count]{opacity:1;transform:none;transition:none}}

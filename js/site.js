@@ -49,18 +49,20 @@
   }
 
   /* ---------- count up ---------- */
+  // 2026-12-17: this used to rewrite the number's textContent every animation
+  // frame, which is exactly the bug that got relax-tax's counters cached by
+  // Google mid-tick (e.g. "10.2+" instead of "30+"). No element currently uses
+  // [data-count] (the stat cluster was dropped in an earlier redesign), so this
+  // was dormant, but left as-is it would silently reintroduce the same crawler
+  // bug the moment a stat counter comes back. Fixed the same way as relax-tax:
+  // the digits are set once, immediately, to the final value; only a CSS
+  // opacity/transform reveal (`.counted`) animates, so raw HTML always shows
+  // the correct number from first paint, visitor or crawler.
   function countUp(el) {
     var target = parseFloat(el.getAttribute('data-count'));
     var dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
-    var dur = 1400, t0 = null;
-    if (reduce) { el.textContent = target.toFixed(dec); return; }
-    function frame(t) {
-      if (!t0) t0 = t;
-      var p = Math.min((t - t0) / dur, 1);
-      el.textContent = (target * (1 - Math.pow(1 - p, 3))).toFixed(dec);
-      if (p < 1) requestAnimationFrame(frame); else el.textContent = target.toFixed(dec);
-    }
-    requestAnimationFrame(frame);
+    el.textContent = target.toFixed(dec);
+    el.classList.add('counted');
   }
   var counters = $$('[data-count]');
   if (counters.length) {
