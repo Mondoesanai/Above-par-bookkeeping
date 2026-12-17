@@ -1,4 +1,4 @@
-# Above Par Bookkeeping — https://aboveparbookkeeping.com
+# Above Par Bookkeeping — https://www.aboveparbookkeeping.com
 # All reputable crawlers welcome, including AI answer engines.
 
 User-agent: *
@@ -32,4 +32,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://aboveparbookkeeping.com/sitemap.xml
+Sitemap: https://www.aboveparbookkeeping.com/sitemap.xml

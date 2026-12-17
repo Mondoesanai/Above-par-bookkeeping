@@ -17,10 +17,10 @@
 
 ## Pages
 
-- [Home](https://aboveparbookkeeping.com/): overview of services, the 60-second books-health quiz, how it works, booking, and contact.
-- [About](https://aboveparbookkeeping.com/about.html): the practice's story and standard (Precision, Clarity, Partnership), how the monthly cadence works, and FAQs.
-- [Services](https://aboveparbookkeeping.com/services.html): detailed breakdown of payroll processing, budget and forecasting, invoice management, plus monthly bookkeeping, catch-up/cleanup, and year-end packages.
-- [Contact](https://aboveparbookkeeping.com/contact.html): book a free consultation or send a message; phone, email, hours, and service area.
+- [Home](https://www.aboveparbookkeeping.com/): overview of services, the 60-second books-health quiz, how it works, booking, and contact.
+- [About](https://www.aboveparbookkeeping.com/about.html): the practice's story and standard (Precision, Clarity, Partnership), how the monthly cadence works, and FAQs.
+- [Services](https://www.aboveparbookkeeping.com/services.html): detailed breakdown of payroll processing, budget and forecasting, invoice management, plus monthly bookkeeping, catch-up/cleanup, and year-end packages.
+- [Contact](https://www.aboveparbookkeeping.com/contact.html): book a free consultation or send a message; phone, email, hours, and service area.
 
 ## Common questions
 
